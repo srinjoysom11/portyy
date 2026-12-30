@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-onest);
+  --color-ink: #17152a;
+  
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #ffc52b;
+  scrollbar-color: var(--color-ink) transparent;
+}
+
+body {
+  overflow-x: clip;
+}
+
+.display {
+  font-family: var(--font-unbounded);
+}
+
+/* A path drawing itself from left to right */
+.trace {
+  stroke-dasharray: 1;
+  animation: trace 1.1s cubic-bezier(0.3, 0, 0.2, 1);
+}
+
+@keyframes trace {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.link {
+  font-weight: 500;
+  text-decoration: underline 2px;
+  text-underline-offset: 6px;
+}
+
+.link:hover {
+  text-decoration-thickness: 4px;
+}
+
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+::selection {
+  background: #ffc52b;
+  color: #17152a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -17,7 +17,7 @@ export const projects = [
   {
     title: "Lattice Knot",
     description:
-      "Investigating lattice knots by computation: generating knot words of various lengths and applying elementary operations to them.",
+      "Investigating lattice knots by computation: generating knot words of various lengths and applying elementary moves to them.",
     topics: "Topology, knot theory",
     href: `${GITHUB}/Latticeknots`,
     image: "/git2.webp",
@@ -35,7 +35,7 @@ export const projects = [
   {
     title: "Trading Using Open Interest Data",
     description:
-      "Trading Bank Nifty on open interest and the put-call ratio. Built for Kriti, IIT Guwahati's inter-hostel tech competition, where our team came third.",
+      "A Bank Nifty trading strategy based on open interest and the put-call ratio. Built for Kriti, IIT Guwahati's inter-hostel tech competition, where our team came third.",
     topics: "Trading, options",
     href: `${GITHUB}/KRITI2024`,
     image: "/git4.jfif",
@@ -46,14 +46,14 @@ export const projects = [
 export const courses = [
   { topic: "Real Analysis", source: "Bartle & Sherbert, Carothers", remark: "1+0=1? Prove it." },
   { topic: "Complex Analysis", source: "Churchill & Brown", remark: "Analysing the 'Analytic'." },
-  { topic: "Number Theory and Modern Algebra", source: "David Burton, I. N. Herstein", remark: "THE BEST (10/10)" },
-  { topic: "Galois Theory", source: "Patrick Morandi (only feasible choice)", remark: "Some problems you cannot solve. (Iykyk)" },
-  { topic: "Discrete Mathematics", source: "Kenneth Rosen", remark: "1,2 ka 4.. Learn to count" },
-  { topic: "Graph Theory", source: "Bondy & Murty", remark: "Emily in Paris. Euler in Königsberg." },
-  { topic: "Probability Theory", source: "Grimmett & Stirzaker", remark: "4cr ki naukri" },
+  { topic: "Number Theory and Modern Algebra", source: "David Burton, I. N. Herstein", remark: "The best. (10/10)" },
+  { topic: "Galois Theory", source: "Patrick Morandi (the only feasible choice)", remark: "Some problems you cannot solve. (IYKYK)" },
+  { topic: "Discrete Mathematics", source: "Kenneth Rosen", remark: "1, 2 ka 4... Learn to count." },
+  { topic: "Graph Theory", source: "Bondy & Murty", remark: "Emily in Paris, Euler in Königsberg." },
+  { topic: "Probability Theory", source: "Grimmett & Stirzaker", remark: "4 cr ki naukri." },
   { topic: "Stochastic Calculus", source: "Shreve II", remark: "Shake it up, shake it down. Speed it up now." },
   { topic: "Financial Mathematics I", source: "M. Capiński", remark: "Commerce crash course." },
-  { topic: "FE II", source: "Shreve II, and papers", remark: "F for Fun. F for Finance." },
+  { topic: "FE II", source: "Shreve II and papers", remark: "F for Fun. F for Finance." },
   { topic: "Numerical Analysis", source: "Jain, Iyengar, Jain", remark: "Comedy of Errors." },
   { topic: "Matrix Computation", source: "Gene H. Golub", remark: "Glitch in the matrix." },
   { topic: "Operating Systems", source: "The xv6 guide", remark: "Important for your systems job." },

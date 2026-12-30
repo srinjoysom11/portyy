@@ -37,8 +37,8 @@ export default function Home() {
                 Som
               </h1>
               <p className="mt-7 max-w-[33rem] text-pretty text-xl leading-relaxed sm:text-2xl sm:leading-relaxed lg:mt-9 lg:max-w-[min(33rem,40vw)]">
-                Software engineer and Mathematics &amp; Computing graduate from IIT Guwahati. I build
-                things, price options and collect hard maths courses.
+                I&apos;m a software engineer and a Mathematics &amp; Computing graduate of IIT
+                Guwahati. I build software, price options and enjoy difficult mathematics.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-4 sm:gap-x-7 sm:text-lg">
                 <a href="/pdfs/cv.pdf" download className="rounded-full bg-ink px-6 py-3.5 font-semibold text-white transition-colors hover:bg-[#d4321a] sm:px-7">
@@ -86,7 +86,7 @@ export default function Home() {
                 </li>
               ))}
               <li className="text-lg">
-                More on <a href={GITHUB} {...external} className="link">GitHub</a>, and contests on{" "}
+                More on <a href={GITHUB} {...external} className="link">GitHub</a>, and my contests are on{" "}
                 <a href={CODEFORCES} {...external} className="link">Codeforces</a>.
               </li>
             </ul>
@@ -98,7 +98,7 @@ export default function Home() {
 
         <Chapter id="courses" title="Courses" ground="bg-[#0b7a4b]">
           <p className="mt-8 max-w-[40rem] text-xl leading-relaxed">
-            What I took, the book that got me through it, and my honest review.
+            The courses I took, the books that got me through them, and my honest reviews.
           </p>
           <ul className="mt-14 border-b border-white/30">
             {courses.map((course) => (
@@ -119,7 +119,7 @@ export default function Home() {
               </h3>
               <div className="mt-7 max-w-[38rem] space-y-5 text-lg leading-relaxed text-white/90">
                 <p>
-                  Make a knot from unit sticks along the edges of a cubic grid. How few can you get
+                  Build a knot from unit sticks along the edges of a cubic grid. How few can you get
                   away with? The trefoil needs 24, the figure-eight 30, the cinquefoil 34. We prove
                   that 5<sub>2</sub> needs exactly 36.
                 </p>
@@ -157,13 +157,12 @@ export default function Home() {
             <div>
               <div className="max-w-[36rem] space-y-6 text-xl leading-relaxed sm:text-2xl sm:leading-relaxed">
                 <p>
-                  I&apos;m Srinjoy. I studied Mathematics &amp; Computing at IIT Guwahati, and now I
-                  work as a software engineer.
+                  I studied Mathematics &amp; Computing at IIT Guwahati and now work as a software
+                  engineer.
                 </p>
                 <p>
-                  Away from the screen you&apos;ll find me at a quiz or on a pickleball court. This
-                  site is my corner of the internet for everything else. I hope you found something
-                  interesting.
+                  Away from the screen, you&apos;ll find me at a quiz or on a pickleball court. This
+                  site is my corner of the internet. I hope you find something interesting here.
                 </p>
               </div>
               <div className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-4 text-lg">

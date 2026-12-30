@@ -144,11 +144,12 @@ export default function Home() {
         <Chapter id="about" title="About" ground="bg-[#0f6fc0]">
           <div className="mt-14 grid items-center gap-x-20 gap-y-12 lg:mt-20 lg:grid-cols-[5fr_7fr]">
             <Image
-              src="/IMG-20260702-WA0010.jpg"
-              alt="Srinjoy on a pickleball court, holding a paddle"
-              width={436}
-              height={542}
-              className="w-full max-w-md rounded-[2.5rem]"
+              src="/pickleball-halftone.webp"
+              alt="Halftone picture of Srinjoy holding a pickleball paddle"
+              width={1100}
+              height={1368}
+              unoptimized
+              className="w-full max-w-md rounded-[2.5rem] bg-[#ffc52b]"
             />
             <div>
               <div className="max-w-[36rem] space-y-6 text-xl leading-relaxed sm:text-2xl sm:leading-relaxed">

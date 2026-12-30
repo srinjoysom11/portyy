@@ -11,8 +11,7 @@ export const projects = [
       "Pricing European, American, Asian and barrier options with Monte Carlo methods and numerical solutions of differential equations.",
     topics: "Finance, scientific computing",
     href: `${GITHUB}/Monte-Carlo-and-Numerical-Methods-for-Computational-Finance`,
-    image: "/git1.png",
-    alt: "Line chart of five simulated random paths",
+    drawing: "paths" as const,
   },
   {
     title: "Lattice Knot",
@@ -20,8 +19,7 @@ export const projects = [
       "Investigating lattice knots by computation: generating knot words of various lengths and applying elementary moves to them.",
     topics: "Topology, knot theory",
     href: `${GITHUB}/Latticeknots`,
-    image: "/git2.webp",
-    alt: "Orange and green ropes tied together in a knot",
+    drawing: "trefoil" as const,
   },
   {
     title: "Playing With Networks",
@@ -29,8 +27,7 @@ export const projects = [
       "Exploring computer networks: simulating a switch fabric, network programming, routing protocols and more.",
     topics: "Computer networks, network science",
     href: "https://github.com/skrj-gh/computer-networks",
-    image: "/git3.jfif",
-    alt: "Illustration of connected computers, servers and cloud services",
+    drawing: "network" as const,
   },
   {
     title: "Trading Using Open Interest Data",
@@ -38,8 +35,7 @@ export const projects = [
       "A Bank Nifty trading strategy based on open interest and the put-call ratio. Built for Kriti, IIT Guwahati's inter-hostel tech competition, where our team came third.",
     topics: "Trading, options",
     href: `${GITHUB}/KRITI2024`,
-    image: "/git4.jfif",
-    alt: "The Bombay Stock Exchange tower",
+    drawing: "candles" as const,
   },
 ];
 

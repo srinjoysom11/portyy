@@ -38,8 +38,8 @@ export default function Home() {
                 Som
               </h1>
               <p className="mt-7 max-w-[33rem] text-pretty text-xl leading-relaxed sm:text-2xl sm:leading-relaxed lg:mt-9 lg:max-w-[min(33rem,40vw)]">
-                I&apos;m a software engineer and a Mathematics &amp; Computing graduate of IIT
-                Guwahati. I build software, price options and enjoy difficult mathematics.
+                I&apos;m a software engineer. I studied Mathematics &amp; Computing at IIT Guwahati, and I
+                still count on my fingers.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-4 sm:gap-x-7 sm:text-lg">
                 <a href="/pdfs/cv.pdf" download className="rounded-full bg-ink px-6 py-3.5 font-semibold text-white transition-colors hover:bg-[#d4321a] sm:px-7">

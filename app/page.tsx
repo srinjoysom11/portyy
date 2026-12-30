@@ -3,6 +3,7 @@ import { ReactNode } from "react";
 import KnotFigure from "@/components/KnotFigure";
 import Nav from "@/components/Nav";
 import OptionPricer from "@/components/OptionPricer";
+import ProjectDrawing from "@/components/ProjectDrawing";
 import { GITHUB, KNOT_LEAN, KNOT_PAPER, KNOT_REPO, KNOT_SITE, courses, projects } from "@/lib/content";
 
 const external = { target: "_blank", rel: "noreferrer" };
@@ -28,8 +29,8 @@ export default function Home() {
       <Nav />
 
       <main>
-        <section id="top" className="overflow-clip bg-[#ffc52b] text-ink">
-          <div className="relative mx-auto grid min-h-svh max-w-[96rem] px-5 sm:px-10 lg:grid-cols-[7fr_5fr] lg:px-16">
+        <section id="top" className="bg-[#ffc52b] text-ink">
+          <div className="relative mx-auto grid min-h-svh max-w-[96rem] gap-x-10 px-5 sm:px-10 lg:grid-cols-[auto_1fr] lg:px-16">
             <div className="relative z-10 flex flex-col justify-center pt-14 lg:py-24">
               <h1 className="display text-[clamp(3.4rem,10.5vw,11rem)] font-black leading-[0.9] tracking-[-0.045em]">
                 Srinjoy
@@ -37,8 +38,8 @@ export default function Home() {
                 Som
               </h1>
               <p className="mt-7 max-w-[33rem] text-pretty text-xl leading-relaxed sm:text-2xl sm:leading-relaxed lg:mt-9 lg:max-w-[min(33rem,40vw)]">
-                Software engineer and Mathematics &amp; Computing graduate from IIT Guwahati. I build
-                things, price options and collect hard maths courses.
+                I&apos;m a software engineer. I studied Mathematics &amp; Computing at IIT Guwahati, and I
+                still count on my fingers.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-4 sm:gap-x-7 sm:text-lg">
                 <a href="/pdfs/cv.pdf" download className="rounded-full bg-ink px-6 py-3.5 font-semibold text-white transition-colors hover:bg-[#d4321a] sm:px-7">
@@ -48,14 +49,14 @@ export default function Home() {
                 <a href={LINKEDIN} {...external} className="link">LinkedIn</a>
               </div>
             </div>
-            <div className="relative mx-auto mt-6 aspect-[1100/1374] w-full max-w-md self-end lg:absolute lg:bottom-0 lg:right-10 lg:mt-0 lg:w-[min(46%,75svh)] lg:max-w-none">
+            <div className="relative mb-28 mt-12 aspect-[4/5] w-full max-w-md overflow-hidden rounded-[2.5rem] lg:mb-0 lg:mt-0 lg:w-[min(100%,62svh)] lg:max-w-none lg:self-center lg:justify-self-end">
               <Image
-                src="/portrait-halftone.webp"
-                alt="Halftone portrait of Srinjoy Som"
+                src="/portrait.jpg"
+                alt="Srinjoy Som, smiling"
                 fill
                 preload
-                unoptimized
-                className="object-contain object-bottom"
+                sizes="(min-width: 1024px) 40vw, 90vw"
+                className="object-cover object-[50%_15%]"
               />
             </div>
           </div>
@@ -67,15 +68,10 @@ export default function Home() {
               {projects.map((project) => (
                 <li key={project.href}>
                   <a href={project.href} {...external} className="group grid gap-x-8 gap-y-5 sm:grid-cols-[15rem_1fr] sm:items-center">
-                    <span className="relative block aspect-[4/3] overflow-hidden rounded-[1.75rem] bg-[#7d1a0b]">
-                      <Image
-                        src={project.image}
-                        alt=""
-                        fill
-                        sizes="(min-width: 640px) 240px, 90vw"
-                        className="object-cover opacity-90 mix-blend-luminosity transition duration-300 group-hover:scale-105 group-hover:opacity-100 group-hover:mix-blend-normal"
-                      />
-                    </span>
+                    <ProjectDrawing
+                      name={project.drawing}
+                      className="w-full rounded-[1.75rem] bg-[#7d1a0b] transition-colors duration-200 group-hover:bg-ink"
+                    />
                     <span className="block">
                       <span className="block text-2xl font-semibold leading-snug decoration-2 underline-offset-[6px] group-hover:underline">
                         {project.title}
@@ -86,7 +82,7 @@ export default function Home() {
                 </li>
               ))}
               <li className="text-lg">
-                More on <a href={GITHUB} {...external} className="link">GitHub</a>, and contests on{" "}
+                More on <a href={GITHUB} {...external} className="link">GitHub</a>, and my contests are on{" "}
                 <a href={CODEFORCES} {...external} className="link">Codeforces</a>.
               </li>
             </ul>
@@ -98,7 +94,7 @@ export default function Home() {
 
         <Chapter id="courses" title="Courses" ground="bg-[#0b7a4b]">
           <p className="mt-8 max-w-[40rem] text-xl leading-relaxed">
-            What I took, the book that got me through it, and my honest review.
+            The courses I took, the books that got me through them, and my honest reviews.
           </p>
           <ul className="mt-14 border-b border-white/30">
             {courses.map((course) => (
@@ -119,7 +115,7 @@ export default function Home() {
               </h3>
               <div className="mt-7 max-w-[38rem] space-y-5 text-lg leading-relaxed text-white/90">
                 <p>
-                  Make a knot from unit sticks along the edges of a cubic grid. How few can you get
+                  Build a knot from unit sticks along the edges of a cubic grid. How few can you get
                   away with? The trefoil needs 24, the figure-eight 30, the cinquefoil 34. We prove
                   that 5<sub>2</sub> needs exactly 36.
                 </p>
@@ -157,13 +153,12 @@ export default function Home() {
             <div>
               <div className="max-w-[36rem] space-y-6 text-xl leading-relaxed sm:text-2xl sm:leading-relaxed">
                 <p>
-                  I&apos;m Srinjoy. I studied Mathematics &amp; Computing at IIT Guwahati, and now I
-                  work as a software engineer.
+                  I studied Mathematics &amp; Computing at IIT Guwahati and now work as a software
+                  engineer.
                 </p>
                 <p>
-                  Away from the screen you&apos;ll find me at a quiz or on a pickleball court. This
-                  site is my corner of the internet for everything else. I hope you found something
-                  interesting.
+                  Away from the screen, you&apos;ll find me at a quiz or on a pickleball court. This
+                  site is my corner of the internet. I hope you find something interesting here.
                 </p>
               </div>
               <div className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-4 text-lg">

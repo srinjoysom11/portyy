@@ -88,8 +88,8 @@ export default function OptionPricer() {
       </svg>
       <figcaption className="mt-4">
         <p className="text-lg leading-relaxed">
-          What is the right to buy at 100 worth, a year from now? Simulate futures, average what the
-          white ones pay.
+          What is the right to buy a stock at 100, one year from now, worth today? Simulate many
+          futures and average what the white paths pay.
         </p>
         <div className="mt-5 flex flex-wrap items-center gap-x-8 gap-y-5">
           <p aria-live="polite">

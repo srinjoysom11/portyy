@@ -29,8 +29,8 @@ export default function Home() {
       <Nav />
 
       <main>
-        <section id="top" className="bg-[#ffc52b] text-ink">
-          <div className="relative mx-auto grid min-h-svh max-w-[96rem] gap-x-10 px-5 sm:px-10 lg:grid-cols-[auto_1fr] lg:px-16">
+        <section id="top" className="overflow-clip bg-[#ffc52b] text-ink">
+          <div className="relative mx-auto grid min-h-svh max-w-[96rem] px-5 sm:px-10 lg:grid-cols-[7fr_5fr] lg:px-16">
             <div className="relative z-10 flex flex-col justify-center pt-14 lg:py-24">
               <h1 className="display text-[clamp(3.4rem,10.5vw,11rem)] font-black leading-[0.9] tracking-[-0.045em]">
                 Srinjoy
@@ -49,14 +49,14 @@ export default function Home() {
                 <a href={LINKEDIN} {...external} className="link">LinkedIn</a>
               </div>
             </div>
-            <div className="relative mb-28 mt-12 aspect-[4/5] w-full max-w-md overflow-hidden rounded-[2.5rem] lg:mb-0 lg:mt-0 lg:w-[min(100%,62svh)] lg:max-w-none lg:self-center lg:justify-self-end">
+            <div className="relative mx-auto mt-6 aspect-[1100/1374] w-full max-w-md self-end lg:absolute lg:bottom-0 lg:right-10 lg:mt-0 lg:w-[min(46%,75svh)] lg:max-w-none">
               <Image
-                src="/portrait.jpg"
-                alt="Srinjoy Som, smiling"
+                src="/portrait-halftone.webp"
+                alt="Halftone portrait of Srinjoy Som, smiling"
                 fill
                 preload
-                sizes="(min-width: 1024px) 40vw, 90vw"
-                className="object-cover object-[50%_15%]"
+                unoptimized
+                className="object-contain object-bottom"
               />
             </div>
           </div>
